@@ -9,12 +9,14 @@ zookeeper-server-start.bat ..\..\etc\kafka\zookeeper.properties
 kafka-server-start.bat ..\..\etc\kafka\server.properties
 
 3) Start producer.
+
 kafka-console-producer.bat --broker-list localhost:9092 --topic text.test
 
 4) Start Consumer.
+
 kafka-console-consumer.bat --topic text.test --from-beginning --zookeeper localhost:2181
 
-Then start pumping messages from producer and you should receive it on consumer.
+5) Then start pumping messages from producer and you should receive it on consumer.
 
 
 
